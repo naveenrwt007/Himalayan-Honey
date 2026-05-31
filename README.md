@@ -4,6 +4,7 @@ A premium, production-ready e-commerce platform for selling authentic Himalayan 
 
 ## 🎯 Project Overview
 
+<<<<<<< HEAD
 **Status:** Phase 2 - Backend Implementation In Progress ✅
 
 Recent progress:
@@ -14,6 +15,9 @@ Recent progress:
 - Client build fix: added `terser` dev dependency and verified `npm run build` completes successfully.
  - Checkout/payment flow wired: frontend `Checkout` page supports Razorpay and Stripe flows; backend payment controllers implemented.
  - Stripe webhook handler added on the server to finalize orders when Stripe payments succeed.
+=======
+**Status:** Phase 1 - UI Scaffolding Complete ✅
+>>>>>>> 6c103037f8ec6b32df0b0b0e0295ab65228c548b
 
 This is a full-stack honey e-commerce application featuring:
 - Premium UI/UX with React + Tailwind CSS
@@ -110,8 +114,11 @@ npm run dev
 cd ../server
 npm install
 npm run dev
+<<<<<<< HEAD
 # Optional: populate sample data (requires MONGODB_URI in .env)
 npm run seed
+=======
+>>>>>>> 6c103037f8ec6b32df0b0b0e0295ab65228c548b
 ```
 
 4. **Environment Variables**
@@ -127,6 +134,7 @@ Create `.env` files in both `client/` and `server/` folders using `.env.example`
 - [x] Responsive design implementation
 
 ### 🔄 Phase 2: Backend Development (IN PROGRESS)
+<<<<<<< HEAD
 - [x] Database models implementation
 - [x] API endpoint implementation (controllers for auth, products, cart, orders, payments, users, admin)
 - [x] Authentication system (register/login/logout with JWT)
@@ -153,6 +161,33 @@ Create `.env` files in both `client/` and `server/` folders using `.env.example`
 - [x] User management (backend endpoints)
 - [x] Coupon management (backend endpoints)
 - [x] Analytics dashboard (backend endpoints)
+=======
+- [ ] Database models implementation
+- [ ] API endpoint implementation
+- [ ] Authentication system
+- [ ] Product management API
+- [ ] Cart & order system
+
+### 📦 Phase 3: Payment Integration
+- [ ] Razorpay integration
+- [ ] Stripe integration
+- [ ] Payment verification
+- [ ] Invoice generation
+
+### 👤 Phase 4: User Management
+- [ ] User authentication
+- [ ] Profile management
+- [ ] Order history
+- [ ] Wishlist functionality
+- [ ] Address management
+
+### 🛠️ Phase 5: Admin Panel
+- [ ] Product management
+- [ ] Order management
+- [ ] User management
+- [ ] Coupon management
+- [ ] Analytics dashboard
+>>>>>>> 6c103037f8ec6b32df0b0b0e0295ab65228c548b
 
 ### 🌐 Phase 6: Deployment
 - [ ] Frontend deployment (Vercel)
@@ -320,7 +355,14 @@ Private - For authorized use only
 
 ---
 
+<<<<<<< HEAD
 **Last Updated**: May 31, 2026
 **Current Phase**: Phase 2 - Backend Implementation In Progress ✅
 
 For next steps, refer to the Phase 2 implementation guide.
+=======
+**Last Updated**: May 28, 2026
+**Current Phase**: Phase 1 UI Scaffolding ✅
+
+For next steps, refer to the Phase 2 implementation guide.
+>>>>>>> 6c103037f8ec6b32df0b0b0e0295ab65228c548b
