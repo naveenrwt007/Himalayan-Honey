@@ -1,0 +1,38 @@
+{
+  "name": "honey-ecommerce-client",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint src --ext js,jsx",
+    "format": "prettier --write \"src/**/*.{js,jsx,css}\""
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.14.2",
+    "axios": "^1.6.0",
+    "framer-motion": "^10.16.1",
+    "zustand": "^4.3.9",
+    "react-icons": "^4.11.0",
+    "react-hot-toast": "^2.4.1",
+    "react-slick": "^0.29.0",
+    "slick-carousel": "^1.8.1",
+    "embla-carousel-react": "^7.1.0",
+    "embla-carousel-autoplay": "^7.1.0",
+    "stripe": "^14.1.0"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.3.2",
+    "postcss": "^8.4.24",
+    "autoprefixer": "^10.4.14",
+    "@vitejs/plugin-react": "^4.0.3",
+    "vite": "^4.4.0",
+    "terser": "^5.20.0",
+    "eslint": "^8.48.0",
+    "prettier": "^3.0.0"
+  }
+}

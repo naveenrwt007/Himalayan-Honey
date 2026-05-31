@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply antialiased;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-6 py-3 bg-honey-gold text-forest-green rounded-lg font-semibold hover:bg-opacity-90 transition-all duration-300;
+  }
+  
+  .btn-secondary {
+    @apply px-6 py-3 border-2 border-honey-gold text-honey-gold rounded-lg font-semibold hover:bg-honey-gold hover:text-forest-green transition-all duration-300;
+  }
+  
+  .card-luxury {
+    @apply rounded-xl shadow-luxury backdrop-blur-md bg-white bg-opacity-95;
+  }
+  
+  .text-gradient {
+    @apply bg-gradient-to-r from-honey-gold to-warm-brown bg-clip-text text-transparent;
+  }
+}
+
+/* Smooth animations */
+@keyframes shimmer {
+  0% { background-position: -1000px 0; }
+  100% { background-position: 1000px 0; }
+}
+
+.shimmer {
+  animation: shimmer 2s infinite;
+}
+
+/* Glass morphism effect */
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
