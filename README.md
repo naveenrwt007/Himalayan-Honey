@@ -4,6 +4,7 @@ A premium, production-ready e-commerce platform for selling authentic Himalayan 
 
 ## 🎯 Project Overview
 **Status:** Phase 1 - Completed ✅
+
 **Status:** Phase 2 - Backend Implementation In Progress ✅
 
 Recent progress:
