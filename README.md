@@ -3,8 +3,7 @@
 A premium, production-ready e-commerce platform for selling authentic Himalayan honey. Built with modern technologies and designed for scalability.
 
 ## 🎯 Project Overview
-
-<<<<<<< HEAD
+**Status:** Phase 1 - Completed ✅
 **Status:** Phase 2 - Backend Implementation In Progress ✅
 
 Recent progress:
@@ -15,9 +14,8 @@ Recent progress:
 - Client build fix: added `terser` dev dependency and verified `npm run build` completes successfully.
  - Checkout/payment flow wired: frontend `Checkout` page supports Razorpay and Stripe flows; backend payment controllers implemented.
  - Stripe webhook handler added on the server to finalize orders when Stripe payments succeed.
-=======
+
 **Status:** Phase 1 - UI Scaffolding Complete ✅
->>>>>>> 6c103037f8ec6b32df0b0b0e0295ab65228c548b
 
 This is a full-stack honey e-commerce application featuring:
 - Premium UI/UX with React + Tailwind CSS
